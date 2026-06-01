@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="Nova — a brutalist URL shortener. Paste a link, get it back short."
+    />
+    <title>Nova — URL Shortener</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&family=Archivo+Expanded:wght@600;700;800;900&family=Space+Mono:wght@400;700&display=swap"
+    />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+  
+    <main id="app" class="nova-shell" aria-label="Nova URL shortener"></main>
+
+    <noscript>
+      <p style="color: #fff; padding: 40px; font-family: monospace">
+        Nova needs JavaScript enabled to shorten links. The API is also reachable
+        directly at <code>POST /urls</code>.
+      </p>
+    </noscript>
+
+    <script type="module" src="/static/main.js"></script>
+  </body>
+</html>
